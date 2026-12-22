@@ -352,7 +352,7 @@ Report long tasks {#report-long-tasks}
             1. Set |attribution|'s {{PerformanceEntry/entryType}} attribute to <code>"taskattribution"</code>.
             1. Set |attribution|'s {{PerformanceEntry/startTime}} and {{PerformanceEntry/duration}} to 0.
             1. Set |attribution|'s {{containerType}} attribute to <code>"window"</code>.
-            1. Set |attribution|'s {{containerName}} and {{containerSrc}} attributes to the empty string.
+            1. Set |attribution|'s {{containerId}}, {{containerName}}, and {{containerSrc}} attributes to the empty string.
             1. If |culpritSettings| is not <code>null</code>:
                 1. Let |culpritBC| be |culpritSettings|'s [=environment settings object/global object=]'s [=Window/browsing context=].
                 1. Assert: |culpritBC| is not <code>null</code>.
