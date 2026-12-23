@@ -112,7 +112,7 @@ Usage Example {#example}
 Terminology {#sec-terminology}
 ==============================
 
-<dfn export>Long task</dfn> refers to any of the following occurrences whose duration exceeds 50ms:
+<dfn export>Long task</dfn> refers to any of the following occurrences whose duration is at least 50ms:
 
 * An event loop <a>task</a> plus the <a>perform a microtask checkpoint</a> that follows immediately afterwards. This captures the duration of an event loop <a>task</a>, including its associated <a>microtasks</a>.
 
