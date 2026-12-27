@@ -293,8 +293,6 @@ Report long tasks {#report-long-tasks}
 <div algorithm="Report long tasks">
     Given |start time|, |end time|, |top-level browsing contexts|, and |task|, perform the following algorithm:
 
-    1. [=Record task end time=] given |end time| and |task|'s [=task/document=].
-
     1. If |end time| minus |start time| is less than the long tasks threshold of 50 ms, abort these steps.
 
     1. Let |destinationRealms| be an empty set.
