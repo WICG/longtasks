@@ -220,7 +220,7 @@ The <dfn attribute for=TaskAttributionTiming>containerName</dfn> attribute's get
 
 The <dfn attribute for=TaskAttributionTiming>containerId</dfn> attribute's getter will return the value of the <a lt="culprit browsing context container">container</a>'s <code>id</code> content attribute. If no single <a>culprit browsing context container</a> is found, it will return the empty string.
 
-The <dfn attribute for=TaskAttributionTiming>containerSrc</dfn> attribute's getter will return the value of the <a lt="culprit browsing context container">container</a>'s <code>src</code> content attribute. If no single <a>culprit browsing context container</a> is found, it will return the empty string.
+The <dfn attribute for=TaskAttributionTiming>containerSrc</dfn> attribute's getter will return the value of the <a lt="culprit browsing context container">container</a>'s <{object/data}> content attribute for an <{object}> element, or its <code>src</code> content attribute otherwise. If no single <a>culprit browsing context container</a> is found, it will return the empty string.
 
 Pointing to the culprit {#sec-PointingToCulprit}
 ------------------------------------------------
