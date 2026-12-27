@@ -383,8 +383,10 @@ Report long tasks {#report-long-tasks}
 
             1. Set |newEntry|'s {{PerformanceEntry/name}} attribute to |name|.
             1. Set |newEntry|'s {{PerformanceEntry/entryType}} attribute to "<code>longtask</code>".
-            1. Set |newEntry|'s {{PerformanceEntry/startTime}} attribute to the result of [=coarsen time|coarsening=] |start time| given |crossOriginIsolatedCapability|.
-            1. Let |dur| be the result of [=coarsen time|coarsening=] |end time| given |crossOriginIsolatedCapability|, minus |newEntry|'s {{PerformanceEntry/startTime}}.
+            1. Let |coarseStart| be the result of [=coarsen time|coarsening=] |start time| given |crossOriginIsolatedCapability|.
+            1. Let |coarseEnd| be the result of [=coarsen time|coarsening=] |end time| given |crossOriginIsolatedCapability|.
+            1. Set |newEntry|'s {{PerformanceEntry/startTime}} attribute to the [=relative high resolution coarse time=] given |coarseStart| and |newEntry|'s [=relevant global object=].
+            1. Let |dur| be the number of milliseconds in the [=duration from=] |coarseStart| to |coarseEnd|.
             1. Set |newEntry|'s {{PerformanceEntry/duration}} attribute to the integer part of |dur|.
             1. If |attribution| is not <code>null</code>, set |newEntry|'s {{PerformanceLongTaskTiming/attribution}} attribute to a new frozen array containing the single value |attribution|.
 
