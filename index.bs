@@ -324,7 +324,7 @@ Report long tasks {#report-long-tasks}
             1. Otherwise, if |task|'s [=script evaluation environment settings object set=]'s length is greater than one: set |name| to "<code>[=multiple-contexts=]</code>" and |culpritSettings| to <code>null</code>.
             1. Otherwise, i.e. if |task|'s [=script evaluation environment settings object set=]'s length is one:
                 1. Set |culpritSettings| to the single item in |task|'s [=script evaluation environment settings object set=].
-                1. Let |destinationSettings| be |destinationRealm|'s [=relevant settings object=].
+                1. Let |destinationSettings| be |destinationRealm|'s [=realm/settings object=].
                 1. Let |destinationOrigin| be |destinationSettings|'s [=environment settings object/origin=].
                 1. Let |destinationBC| be |destinationSettings|'s [=environment settings object/global object=]'s [=Window/browsing context=].
                 1. Let |culpritBC| be |culpritSettings|'s [=environment settings object/global object=]'s [=Window/browsing context=].
